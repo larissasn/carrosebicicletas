@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+}
+
+.item {
+  background: #111;
+  border-radius: 4px;
+  color: #fff;
+  padding: 20px;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  margin: 0;
+}
+
+span {
+  color: #febe01;
+}
+p {
+  color: #b2b2b2;
+}
+
+a {
+  display: inline-block;
+  background: #febe01;
+  color: #332200;
+  border-radius: 4px;
+  text-decoration: none;
+  padding: 8px;
+}
